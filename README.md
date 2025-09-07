@@ -18,7 +18,7 @@ If you find this work useful, please consider citing the original paper:
 
 **Original Repository**: [https://github.com/darrylho/DejaVid](https://github.com/darrylho/DejaVid)
 
-## 🚀 Features
+## Features
 
 - Complete CPU conversion (no CUDA dependencies)
 - Real DTW algorithm implementation in Python  
